@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "firstYear": 2026,
+  "lastYear": 2031,
+  "updatedAt": "2026-12-15",
+  "holidays": [
+    { "date": "2026-06-03", "name": "전국동시지방선거일" },
+    { "date": "2028-04-12", "name": "국회의원선거일" }
+  ]
+}
