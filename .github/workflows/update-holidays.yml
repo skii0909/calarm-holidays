@@ -1,0 +1,40 @@
+name: Update Korean Public Holidays
+
+on:
+  schedule:
+    # Twice daily in KST: 09:00 KST (00:00 UTC) and 18:00 KST (09:00 UTC)
+    - cron: "0 0,9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-holidays:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and update holidays.json
+        env:
+          DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
+        run: python scripts/update_holidays.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet holidays.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          VERSION=$(python -c "import json; print(json.load(open('holidays.json', encoding='utf-8'))['version'])")
+          git add holidays.json
+          git commit -m "chore: auto-update holidays.json (v${VERSION})"
+          git push
