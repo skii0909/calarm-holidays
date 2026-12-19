@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calarm 개인정보처리방침 / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f1419;
+      --surface: #171e26;
+      --text: #e7edf4;
+      --muted: #9aa7b5;
+      --accent: #6ab0ff;
+      --border: #27323f;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --surface: #ffffff;
+        --text: #1c242d;
+        --muted: #5a6877;
+        --accent: #1d6ce0;
+        --border: #dfe6ee;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+    a { color: var(--accent); }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Calarm 개인정보처리방침</h1>
+    <p class="meta">시행일: 2026년 12월 19일 · 대상 앱: Calarm (<code>com.smartworkalarm</code>)</p>
+
+    <p>Calarm(이하 "앱")은 사용자의 개인정보를 소중히 다루며, 「개인정보 보호법」 및 Google Play 정책을 준수합니다.</p>
+
+    <h2>1. 수집 및 접근하는 정보와 이용 목적</h2>
+    <ul>
+      <li><strong>캘린더 일정 정보 (선택 권한: <code>READ_CALENDAR</code>)</strong>: 사용자가 설정한 휴가·휴무·교대근무 키워드와 일치하는 날에 알람을 자동으로 건너뛰거나 울리기 위해 기기 내 로컬 캘린더 일정을 읽기 전용으로 조회합니다. 캘린더 일정은 외부 서버로 전송하거나 저장하지 않으며 기기 내부에서만 처리됩니다.</li>
+      <li><strong>Microsoft Outlook 캘린더 연동 (선택 기능, 활성화 시)</strong>: 사용자가 직접 Microsoft 계정으로 로그인한 경우, Microsoft Graph API를 통해 최대 31일치 일정 제목과 시간 정보만 읽어 기기 내부 데이터베이스에 저장하며 알람 판단 외의 용도로 사용하지 않습니다.</li>
+      <li><strong>광고 식별자 및 기기 정보 (무료 버전)</strong>: 무료 버전에서는 Google AdMob을 통해 광고가 제공되며, Google AdMob SDK가 광고 제공 및 성과 측정을 위해 광고 ID, IP 주소, 기기·앱 상호작용 정보 등을 처리할 수 있습니다. CALARM PLUS 이용자는 광고가 표시되지 않습니다.</li>
+      <li><strong>결제 정보</strong>: 유료 이용권(CALARM PLUS) 결제는 Google Play 결제 시스템을 통해 안전하게 처리되며, 앱은 사용자의 신용카드나 결제 수단 정보를 직접 수집하거나 저장하지 않습니다.</li>
+      <li><strong>법정공휴일 데이터</strong>: 최신 대한민국 법정공휴일 및 임시공휴일 반영을 위해 공개된 정적 JSON 데이터를 조회하며, 이 과정에서 개인을 식별할 수 있는 정보를 전송하지 않습니다.</li>
+    </ul>
+
+    <h2>2. 알람 및 시스템 권한 사용 안내</h2>
+    <ul>
+      <li><strong>알림 권한 (<code>POST_NOTIFICATIONS</code>)</strong>: 알람 실행, 30분 전 사전 알림, 법정공휴일 업데이트 안내 표시</li>
+      <li><strong>정확한 알람 권한 (<code>SCHEDULE_EXACT_ALARM</code>)</strong>: 지정된 시각에 지연 없이 알람을 울리기 위해 사용</li>
+      <li><strong>전체화면 인텐트 (<code>USE_FULL_SCREEN_INTENT</code>)</strong>: 잠금화면 상태에서 알람 해제 및 다시 울림 화면을 즉시 표시하기 위해 사용</li>
+    </ul>
+
+    <h2>3. 제3자 제공 및 외부 서비스</h2>
+    <ul>
+      <li><strong>Google AdMob</strong> (무료 버전 광고 제공): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
+      <li><strong>Google Play Billing</strong> (인앱 결제 및 구매 복원): <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice" target="_blank" rel="noopener">Google Payments 개인정보처리방침</a></li>
+    </ul>
+
+    <h2>4. 보관 기간 및 삭제 방법</h2>
+    <p>알람 설정, 스킵 이력, 로컬 공휴일 캐시 등 앱이 생성하는 데이터는 사용자 기기 내부에만 저장됩니다. 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 모든 로컬 데이터가 즉시 삭제됩니다. Android 기기 설정의 광고 메뉴에서 광고 ID를 재설정하거나 맞춤 광고를 거부할 수 있습니다.</p>
+
+    <h2>5. 문의처</h2>
+    <p>개인정보 처리와 관련한 문의는 공식 지원 페이지(<a href="https://github.com/skii0909/calarm-holidays/issues" target="_blank" rel="noopener">GitHub Support</a>)를 통해 접수하실 수 있습니다.</p>
+
+    <hr />
+
+    <h1>Calarm Privacy Policy (English)</h1>
+    <p class="meta">Effective Date: December 19, 2026 · App: Calarm (<code>com.smartworkalarm</code>)</p>
+
+    <p>Calarm respects your privacy and is designed to process your alarm and calendar schedules locally on your device.</p>
+
+    <h2>1. Information Accessed &amp; Purpose</h2>
+    <ul>
+      <li><strong>Calendar Events (Optional <code>READ_CALENDAR</code>)</strong>: Accessed in read-only mode solely on your device to automatically skip or trigger alarms based on your vacation, day-off, or shift keywords. Calendar data is never uploaded to our servers.</li>
+      <li><strong>Advertising Data (Free Version Only)</strong>: The free version uses Google AdMob, which may collect device identifiers (Advertising ID) and diagnostic/usage signals to deliver and measure ads. CALARM PLUS removes all ads.</li>
+      <li><strong>In-App Purchases</strong>: Processed securely by Google Play Billing. Calarm does not collect or store payment card details.</li>
+      <li><strong>Public Holiday Feed</strong>: Fetches a static public JSON file for Korean public holidays without transmitting personal identifiers.</li>
+    </ul>
+
+    <h2>2. Data Retention &amp; Deletion</h2>
+    <p>All alarm schedules and preferences are stored locally on your device and are deleted immediately when you clear app storage or uninstall Calarm.</p>
+
+    <h2>3. Contact</h2>
+    <p>For privacy inquiries, please contact us via our <a href="https://github.com/skii0909/calarm-holidays/issues" target="_blank" rel="noopener">Support Page</a>.</p>
+  </main>
+</body>
+</html>
